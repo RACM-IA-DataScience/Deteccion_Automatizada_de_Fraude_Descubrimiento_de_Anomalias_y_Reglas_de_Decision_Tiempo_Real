@@ -128,6 +128,8 @@ def train_and_save_model():
             axes[1].text(v + 15, i, f"{v:,} ({v/len(df_fraudes)*100:.1f}%)", va="center", fontweight="bold")
         axes[1].set_xlim(0, max(tipo_counts.values) * 1.22)
         plt.tight_layout()
+        fig.savefig(out_dir_results / "01_desbalance_y_tipologias.vsg", format="svg", bbox_inches="tight")
+        fig.savefig(out_dir_results / "01_desbalance_y_tipologias.svg", format="svg", bbox_inches="tight")
         fig.savefig(out_dir_results / "01_desbalance_y_tipologias.png", bbox_inches="tight")
         plt.close(fig)
 
@@ -408,6 +410,8 @@ def train_and_save_model():
             )
         axes[1].set_ylim(0, max(riesgo_idx["mean"] * 100) * 1.22)
         plt.tight_layout()
+        fig.savefig(out_dir_results / "02_outliers_iqr_y_isolation_forest.vsg", format="svg", bbox_inches="tight")
+        fig.savefig(out_dir_results / "02_outliers_iqr_y_isolation_forest.svg", format="svg", bbox_inches="tight")
         fig.savefig(out_dir_results / "02_outliers_iqr_y_isolation_forest.png", bbox_inches="tight")
         plt.close(fig)
 
@@ -525,6 +529,8 @@ def train_and_save_model():
         axes[1].set_xlabel("Estadístico χ²")
         axes[1].set_ylabel("Variable Binaria / Dummy")
         plt.tight_layout()
+        fig.savefig(out_dir_results / "03_seleccion_variables_importancia.vsg", format="svg", bbox_inches="tight")
+        fig.savefig(out_dir_results / "03_seleccion_variables_importancia.svg", format="svg", bbox_inches="tight")
         fig.savefig(out_dir_results / "03_seleccion_variables_importancia.png", bbox_inches="tight")
         plt.close(fig)
 
@@ -550,6 +556,8 @@ def train_and_save_model():
         axes[1].set_ylabel("Precisión (Valor Predictivo Positivo)")
         axes[1].legend(loc="upper right", fontsize=8.5)
         plt.tight_layout()
+        fig.savefig(out_dir_results / "04_comparativa_modelos_curvas_roc_pr.vsg", format="svg", bbox_inches="tight")
+        fig.savefig(out_dir_results / "04_comparativa_modelos_curvas_roc_pr.svg", format="svg", bbox_inches="tight")
         fig.savefig(out_dir_results / "04_comparativa_modelos_curvas_roc_pr.png", bbox_inches="tight")
         plt.close(fig)
 
@@ -575,6 +583,8 @@ def train_and_save_model():
                 fontweight="bold",
             )
         plt.tight_layout()
+        fig.savefig(out_dir_results / "05_matrices_confusion.vsg", format="svg", bbox_inches="tight")
+        fig.savefig(out_dir_results / "05_matrices_confusion.svg", format="svg", bbox_inches="tight")
         fig.savefig(out_dir_results / "05_matrices_confusion.png", bbox_inches="tight")
         plt.close(fig)
 
@@ -630,6 +640,8 @@ def train_and_save_model():
         )
         ax.set_title("Árbol de Decisión Interpretable para Detección Automatizada de Fraude (Profundidad = 3)", fontsize=14, fontweight="bold")
         plt.tight_layout()
+        fig.savefig(out_dir_results / "06_arbol_reglas_decision.vsg", format="svg", bbox_inches="tight")
+        fig.savefig(out_dir_results / "06_arbol_reglas_decision.svg", format="svg", bbox_inches="tight")
         fig.savefig(out_dir_results / "06_arbol_reglas_decision.png", bbox_inches="tight")
         plt.close(fig)
 
