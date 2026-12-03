@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Fraude en Tiempo Real: Proceso KDD & Orquestación MLOps" width="100%" />
+</p>
+
 # 💳 Proceso KDD para Detección Automatizada de Fraude, Descubrimiento de Anomalías y Reglas de Decisión
 
 [![License: MIT](https://img.shields.io/badge/Licencia-MIT-yellow.svg?style=for-the-badge)](LICENSE)
